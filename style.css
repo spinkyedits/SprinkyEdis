@@ -1,0 +1,11 @@
+.b1{
+    background-color: rgb(139, 214, 54);
+    color: white;
+    height :50px;
+    width : 350px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
